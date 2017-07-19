@@ -1,5 +1,36 @@
 欢迎
 ===
+### 2017-7-19 polyv-android-sdk-2.0-demo v2.0.3
+### 修改功能
+* 播放界面的错误提示从Toast改为AlertDialog，并且增加了默认提示。在`PolyvPlayerActivity`中。
+* 下载界面的错误提示从Toast改为AlertDialog，并且增加了默认提示。在`PolyvDownloadListViewAdapter`中。
+
+### 功能完善&bug修复
+* 修复视频信息加载失败的问题。
+* 修复PolyvVideoView中setVideoPath和release并发崩溃的问题。
+* 修复视频下载完成后，去掉SDK的存储权限，播放本地视频时，会提示“本地文件损坏”的问题。修改为在播放视频的时候如果是必须从本地播放，就判断是否有读写存储设备权限。
+* 修复只有片头广告，没有片头的情况下，无法播放片尾广告的问题。
+* 修复android6.0以上当第一次安装app后登录，没有授予读写存储设备权限，设置的路径，和第二次已经授予app读写存储设备权限后登录设置的路径，不一致的问题。在`PolyvApplication`中。
+* 修复demo中进入下载列表和进入上传列表没有请求动态权限的问题。在`PolyvMainActivity`中。
+* 修复demo中下载界面点击下载全部没有判断权限的问题。在`PolyvDownloadListViewAdapter`中。
+* 修改demo中下载没有权限提示：检测到拒绝写入SD卡，请先为应用程序分配权限，再重新下载 -> 检测到拒绝写入存储设备，请先为应用程序分配权限，再重新下载。在`PolyvDownloadListViewAdapter`中。
+* 修改demo中从下载列表进行播放，必须从本地播放视频。在`PolyvDownloadListViewAdapter`中。
+* 视频播放增加两个错误类型。在`PolyvPlayerActivity`中。
+* 视频下载增加两个错误类型。在`PolyvDownloadListViewAdapter`中。
+
+### 升级jar包
+* polyvPlayer2.0.2.jar -> polyvPlayer2.0.3.jar
+* polyvSub2.0.2.jar -> polyvSub2.0.3.jar
+* polyvDownload2.0.2.jar -> polyvDownload2.0.3.jar
+* polyvUpload2.0.2.jar -> polyvUpload2.0.3.jar
+
+### 升级源码包
+* polyvDownloadSources2.0.2.jar -> polyvDownloadSources2.0.3.jar
+* polyvPlayerSources2.0.2.jar -> polyvPlayerSources2.0.3.jar
+* polyvUploadSources2.0.2.jar -> polyvUploadSources2.0.3.jar
+
+API文档请看[v2.0.3 API](http://demo.polyv.net/polyv/android/sdk/2.0.3/api/index.html)
+
 ### 2017-6-22 polyv-android-sdk-2.0-demo v2.0.2
 ### 新增功能
 * 下载增加vid判断，并增加一个错误类型。

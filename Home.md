@@ -1,5 +1,26 @@
 欢迎
 ===
+### 2017-8-15 polyv-android-sdk-2.0-demo v2.0.4
+### 功能完善&bug修复
+* 修复某些视频无法播放的问题。
+* 修复打开视频播放，视频还在加载 loading 切换到其他界面（切换到后台），视频加载完成后在后台播放的问题。
+
+### 升级jar包
+* polyvPlayer2.0.3.jar -> polyvPlayer2.0.4.jar
+* polyvSub2.0.3.jar -> polyvSub2.0.4.jar
+* polyvDownload2.0.3.jar -> polyvDownload2.0.4.jar
+* polyvUpload2.0.3.jar -> polyvUpload2.0.4.jar
+
+### 升级so库
+* libijkffmpeg.so
+
+### 升级源码包
+* polyvDownloadSources2.0.3.jar -> polyvDownloadSources2.0.4.jar
+* polyvPlayerSources2.0.3.jar -> polyvPlayerSources2.0.4.jar
+* polyvUploadSources2.0.3.jar -> polyvUploadSources2.0.4.jar
+
+API文档请看[v2.0.4 API](http://demo.polyv.net/polyv/android/sdk/2.0.4/api/index.html)
+
 ### 2017-7-19 polyv-android-sdk-2.0-demo v2.0.3
 ### 修改功能
 * 播放界面的错误提示从Toast改为AlertDialog，并且增加了默认提示。在`PolyvPlayerActivity`中。

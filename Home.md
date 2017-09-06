@@ -1,5 +1,49 @@
 欢迎
 ===
+### 2017-9-6 polyv-android-sdk-2.0-demo v2.0.5
+### 新增功能
+* 播放增加源文件播放支持。
+* 下载增加队列功能。
+* 下载增加源文件下载支持。
+* 视频异常结束增加保存播放进度。
+* demo中在线视频列表添加上拉可以加载更多数据。
+
+### 修改功能
+* 修改播放错误提示内容，并且代码移动到`PolyvErrorMessageUtils`。
+* 修改下载错误提示内容，并且代码移动到`PolyvErrorMessageUtils`。
+* demo中修改从课程列表下载视频时的操作逻辑。
+
+### 新增接口
+* 下载增加获取下载目录下载视频列表`getDownloadDirVideoList`，删除下载目录`deleteDownloaderDir`的工具方法，方法在`PolyvDownloaderUtils`中。
+* `PolyvDownloaderManager`增加`setDownloadQueueCount`设置下载队列总数的接口。`PolyvApplication`类中有调用该接口。
+
+### 功能完善&bug修复
+* 修复seekTo到视频最后几秒会出现视频异常结束的问题。
+* 修复在`PolyvVideoView`的`setOnPreparedListener`回调方法中调用`PolyvVideoView`的`seekTo`方法没有起作用的问题。
+* 从设置系统亮度更改为设置当前窗口的亮度，并移除`android.permission.WRITE_SETTINGS`权限。
+* 修复播放视频广告或者片头时切换其他视频，release并发引起崩溃的问题。
+* 修复切换视频的时候，出现只有部分区域的图像被清除的问题。
+* 完善权限提示功能。
+* 修复上传功能在release apk中不能正常使用的问题。
+* 修复demo中在线视频列表界面由于下载对话框未弹出时退出界面会发生崩溃的问题。
+
+### 升级jar包
+* polyvPlayer2.0.4.jar -> polyvPlayer2.0.5.jar
+* polyvSub2.0.4.jar -> polyvSub2.0.5.jar
+* polyvDownload2.0.4.jar -> polyvDownload2.0.5.jar
+* polyvUpload2.0.4.jar -> polyvUpload2.0.5.jar
+* polyvWidget0.5.1.5.jar -> polyvWidget0.5.1.6.jar
+
+### 升级so库
+* libijkffmpeg.so
+
+### 升级源码包
+* polyvDownloadSources2.0.4.jar -> polyvDownloadSources2.0.5.jar
+* polyvPlayerSources2.0.4.jar -> polyvPlayerSources2.0.5.jar
+* polyvUploadSources2.0.4.jar -> polyvUploadSources2.0.5.jar
+
+API文档请看[v2.0.5 API](http://demo.polyv.net/polyv/android/sdk/2.0.5/api/index.html)
+
 ### 2017-8-15 polyv-android-sdk-2.0-demo v2.0.4
 ### 功能完善&bug修复
 * 修复某些视频无法播放的问题。

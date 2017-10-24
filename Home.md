@@ -1,5 +1,41 @@
 欢迎
 ===
+### 2017-10-24 polyv-android-sdk-2.0-demo v2.0.6
+### 新增功能
+* 视频广告按照分类生效。
+
+### 新增接口
+* `PolyvVideoView`增加`setViewerName`设置观众名称接口。
+* `PolyvVideoView`增加`setViewerParam`设置观众额外参数接口。
+
+### 功能完善&bug修复
+* 修复在视频播放界面切换视频多次后闪退的问题。
+* 修复播放某些视频或者在播放视频中拖动进度会提示视频异常结束错误的问题。
+* 完善播放和下载错误提示文本。增加对用户自行解决问题有帮助的文本。见`PolyvErrorMessageUtils`。
+
+### 已知未修复bug
+* 转存拼接视频无法正常播放完成。
+
+### 升级jar包
+* polyvPlayer2.0.5.jar -> polyvPlayer2.0.6.jar
+* polyvSub2.0.5.jar -> polyvSub2.0.6.jar
+* polyvDownload2.0.5.jar -> polyvDownload2.0.6.jar
+* polyvUpload2.0.5.jar -> polyvUpload2.0.6.jar
+* polyvWidget0.5.1.6.jar -> polyvWidget0.5.1.7.jar
+
+### 移除jar包
+* relinker-1.2.2.jar
+
+### 升级so库
+* libijkffmpeg.so
+
+### 升级源码包
+* polyvDownloadSources2.0.5.jar -> polyvDownloadSources2.0.6.jar
+* polyvPlayerSources2.0.5.jar -> polyvPlayerSources2.0.6.jar
+* polyvUploadSources2.0.5.jar -> polyvUploadSources2.0.6.jar
+
+API文档请看[v2.0.6 API](http://demo.polyv.net/polyv/android/sdk/2.0.6/api/index.html)
+
 ### 2017-9-6 polyv-android-sdk-2.0-demo v2.0.5
 ### 新增功能
 * 播放增加源文件播放支持。

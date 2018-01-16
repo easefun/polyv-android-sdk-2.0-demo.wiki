@@ -1,5 +1,83 @@
 欢迎
 ===
+### 2018-1-16 polyv-android-sdk-2.0-demo v2.2.1
+### 新增功能
+* SDK包上传到maven仓库。
+* 增加跑马灯功能。
+
+### 新增接口
+* `PolyvVideoView`增加多个`setVidByStrategy`多态接口，支持可以只去播放网络视频。
+* `PolyvUploader`增加一个`start`多态接口，支持验证用户剩余空间是否可用。
+* `PolyvUploaderManager`增加一个`getPolyvUploader`多态接口，支持上传视频到指定的分类目录下面。
+
+### 功能完善&bug修复
+* 修复文件大小显示不正确的问题。
+* 修复demo中部分视频播放结束后，向右滑动屏幕快进，视频会重新播放且进度条进度显示不正确的问题。参考`PolyvPlayerActivity`播放器的手势监听及`PolyvPlayerMediaController`的进度条改变监听。
+* 修复demo中账号后台内存空间满了，上传没有提示的问题。使用`PolyvUploader.start(sign,ptime)`方法。
+* 修复demo中播放下一个视频时，进度条的缓存进度没有立刻刷新。
+* demo中在线列表断网下载增加提示。参考`PolyvOnlineListViewAdapter`下载按钮的点击监听。
+* 添加切换视频清晰度成功时再改变选择的码率控件的逻辑。参考`PolyvPlayerMediaController`的`resetBitRateView`方法。
+
+### 已知未修复bug
+* 转存拼接视频无法正常播放完成。
+
+### 新增maven仓库
+```Groovy
+allprojects {
+    repositories {
+        jcenter()
+        maven {url 'http://maven.aliyun.com/nexus/content/repositories/releases/'}
+        maven {url 'https://dl.bintray.com/polyv/android'}
+    }
+}
+```
+
+### 新增依赖
+```Groovy
+compile 'com.easefun.polyv:polyvPlayer:2.2.1'//SDK核心包
+compile 'com.easefun.polyv:polyvPlayerABI:1.3.0'//SDK核心包
+compile 'com.easefun.polyv:polyvDownload:2.2.1'//SDK下载功能
+compile 'com.easefun.polyv:polyvUpload:2.2.1'//SDK上传功能
+compile 'com.nostra13.universalimageloader:universal-image-loader:1.9.5'//demo中图片使用
+compile 'com.easefun.polyv:polyvGif:2.2.1'//demo中课程讨论区显示的内容里用到的包。
+compile 'com.easefun.polyv:polyvSub:2.2.1'//弹幕、截图功能中使用
+```
+
+### 移除jar包
+* alicloud-android-sdk-httpdns-1.1.0.jar
+* alicloud-android-utils-1.0.2.jar
+* bugly_crash_release.jar
+* converter-gson-2.1.0.jar
+* danmaku-flame-master-0.6.2.jar
+* gson-2.7.jar
+* ijkplayer-exo-0.8.0.1.jar
+* ijkplayer-java-0.8.0.1.jar
+* okhttp-3.3.0.jar
+* okio-1.8.0.jar
+* org.apache.http.legacy.jar
+* polyvDownload2.x.x.jar
+* polyvPlayer2.x.x.jar
+* polyvSub2.x.x.jar
+* polyvUpload2.x.x.jar
+* polyvWidget0.5.1.x.jar
+* retrofit-2.1.0.jar 
+* universal-image-loader-1.9.5.jar
+* utdid4all-1.1.5.3_proguard.jar
+
+### 移除so库
+* libijkffmpeg.so
+* libijkplayer.so
+* libijksdl.so
+* libpolyvModule.so
+
+### 升级源码包
+* polyvDownloadSources2.0.6.jar -> polyvDownloadSources2.2.1.jar
+* polyvPlayerSources2.0.6.jar -> polyvPlayerSources2.2.1.jar
+* polyvUploadSources2.0.6.jar -> polyvUploadSources2.2.1.jar
+
+__jar和so都由maven仓库统一管理，通过依赖自动引入。__
+API文档请看[v2.2.1 API](http://repo.polyv.net/android/sdk/2.2.1/api/index.html)
+
 ### 2017-10-24 polyv-android-sdk-2.0-demo v2.0.6
 ### 新增功能
 * 视频广告按照分类生效。

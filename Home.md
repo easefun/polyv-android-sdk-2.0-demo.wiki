@@ -1,5 +1,24 @@
 欢迎
 ===
+### 2018-1-24 polyv-android-sdk-2.0-demo v2.2.2
+### 功能完善&bug修复
+* 增加播放参数。
+
+### 已知未修复bug
+* 转存拼接视频无法正常播放完成。
+
+### 修改依赖
+```Groovy
+//compile 'com.easefun.polyv:polyvPlayer:2.2.1'//SDK核心包
+compile 'com.easefun.polyv:polyvPlayer:2.2.2'//SDK核心包
+```
+
+### 升级源码包
+* polyvPlayerSources2.2.1.jar -> polyvPlayerSources2.2.2.jar
+
+__jar和so都由maven仓库统一管理，通过依赖自动引入。__
+API文档请看[v2.2.2 API](http://repo.polyv.net/android/sdk/2.2.2/api/index.html)
+
 ### 2018-1-16 polyv-android-sdk-2.0-demo v2.2.1
 ### 新增功能
 * SDK包上传到maven仓库。

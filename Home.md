@@ -1,6 +1,6 @@
 欢迎
 ===
-### 2018-1-24 polyv-android-sdk-2.0-demo v2.2.2
+### 2018-1-24 polyv-android-sdk-2.0.0-demo v2.2.2
 ### 功能完善&bug修复
 * 增加播放参数。
 
@@ -19,7 +19,7 @@ compile 'com.easefun.polyv:polyvPlayer:2.2.2'//SDK核心包
 __jar和so都由maven仓库统一管理，通过依赖自动引入。__
 API文档请看[v2.2.2 API](http://repo.polyv.net/android/sdk/2.2.2/api/index.html)
 
-### 2018-1-16 polyv-android-sdk-2.0-demo v2.2.1
+### 2018-1-16 polyv-android-sdk-2.0.0-demo v2.2.1
 ### 新增功能
 * SDK包上传到maven仓库。
 * 增加跑马灯功能。
@@ -97,7 +97,7 @@ compile 'com.easefun.polyv:polyvSub:2.2.1'//弹幕、截图功能中使用
 __jar和so都由maven仓库统一管理，通过依赖自动引入。__
 API文档请看[v2.2.1 API](http://repo.polyv.net/android/sdk/2.2.1/api/index.html)
 
-### 2017-10-24 polyv-android-sdk-2.0-demo v2.0.6
+### 2017-10-24 polyv-android-sdk-2.0.0-demo v2.0.6
 ### 新增功能
 * 视频广告按照分类生效。
 
@@ -133,7 +133,7 @@ API文档请看[v2.2.1 API](http://repo.polyv.net/android/sdk/2.2.1/api/index.ht
 
 API文档请看[v2.0.6 API](http://demo.polyv.net/polyv/android/sdk/2.0.6/api/index.html)
 
-### 2017-9-6 polyv-android-sdk-2.0-demo v2.0.5
+### 2017-9-6 polyv-android-sdk-2.0.0-demo v2.0.5
 ### 新增功能
 * 播放增加源文件播放支持。
 * 下载增加队列功能。
@@ -177,7 +177,7 @@ API文档请看[v2.0.6 API](http://demo.polyv.net/polyv/android/sdk/2.0.6/api/in
 
 API文档请看[v2.0.5 API](http://demo.polyv.net/polyv/android/sdk/2.0.5/api/index.html)
 
-### 2017-8-15 polyv-android-sdk-2.0-demo v2.0.4
+### 2017-8-15 polyv-android-sdk-2.0.0-demo v2.0.4
 ### 功能完善&bug修复
 * 修复某些视频无法播放的问题。
 * 修复打开视频播放，视频还在加载 loading 切换到其他界面（切换到后台），视频加载完成后在后台播放的问题。
@@ -198,7 +198,7 @@ API文档请看[v2.0.5 API](http://demo.polyv.net/polyv/android/sdk/2.0.5/api/in
 
 API文档请看[v2.0.4 API](http://demo.polyv.net/polyv/android/sdk/2.0.4/api/index.html)
 
-### 2017-7-19 polyv-android-sdk-2.0-demo v2.0.3
+### 2017-7-19 polyv-android-sdk-2.0.0-demo v2.0.3
 ### 修改功能
 * 播放界面的错误提示从Toast改为AlertDialog，并且增加了默认提示。在`PolyvPlayerActivity`中。
 * 下载界面的错误提示从Toast改为AlertDialog，并且增加了默认提示。在`PolyvDownloadListViewAdapter`中。
@@ -229,7 +229,7 @@ API文档请看[v2.0.4 API](http://demo.polyv.net/polyv/android/sdk/2.0.4/api/in
 
 API文档请看[v2.0.3 API](http://demo.polyv.net/polyv/android/sdk/2.0.3/api/index.html)
 
-### 2017-6-22 polyv-android-sdk-2.0-demo v2.0.2
+### 2017-6-22 polyv-android-sdk-2.0.0-demo v2.0.2
 ### 新增功能
 * 下载增加vid判断，并增加一个错误类型。
 
@@ -258,7 +258,7 @@ API文档请看[v2.0.3 API](http://demo.polyv.net/polyv/android/sdk/2.0.3/api/in
 
 API文档请看[v2.0.2 API](http://demo.polyv.net/polyv/android/sdk/2.0.2/api/index.html)
 ***
-##### 欢迎来到Polyv-android-sdk-2.0-demo的Wiki。
+##### 欢迎来到Polyv-android-sdk-2.0.0-demo的Wiki。
 ##### 文档内容中的代码都可以从项目中找到。
 ##### 如果本内容与代码不符，以代码为准。
-##### 如果发现内容不符，请好心的提醒我们，我们将马上修改，thanks。
+##### 如果发现内容不符，请好心的提醒我们，我们将马上修改，感谢。

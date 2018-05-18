@@ -28,9 +28,12 @@ compile 'com.easefun.polyv:polyvSub:2.3.1'//弹幕、截图功能中使用
 ```
 
 ### 升级源码包
+* polyvPlayerSources2.2.2.jar -> polyvPlayerSources2.3.1.jar
+* polyvDownloadSources2.2.1.jar -> polyvDownloadSources2.3.1.jar
+* polyvSubSources2.2.1.jar -> polyvSubSources2.3.1.jar
 
 __jar和so都由maven仓库统一管理，通过依赖自动引入。__
-API文档请看[v2.2.2 API](http://repo.polyv.net/android/sdk/2.2.2/api/index.html)
+API文档请看[v2.3.1 API](http://repo.polyv.net/android/sdk/2.3.1/api/index.html)
 
 ### 2018-1-24 polyv-android-sdk-2.0.0-demo v2.2.2
 ### 功能完善&bug修复

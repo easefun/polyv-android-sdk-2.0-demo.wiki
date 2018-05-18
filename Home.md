@@ -1,5 +1,37 @@
 欢迎
 ===
+### 2018-5-18 polyv-android-sdk-2.0.0-demo v2.3.1
+### 新增功能
+* 下载增加一些SD卡的错误判断和错误类型。见`PolyvErrorMessageUtils`。
+
+### 功能完善&bug修复
+* 修复频繁切换视频会闪退的问题。
+* 修复某些情况下视频无法播放的问题。
+* 针对小米手机setKeepScreenOn报错，增加了catch异常。
+* 优化无法创建文件夹和文件的问题。接口调用有改变请看`PolyvApplication`的`PolyvDevMountInfo.getInstance().init(...)`。
+* 优化视频播放的逻辑。
+* 优化下载逻辑。
+* 优化数据库cursor关闭逻辑。
+* 优化视频异常结束的报错逻辑。
+* 修复demo中预览图界面可能会闪退的问题。请看`PolyvPlayerPreviewView`。
+
+### 修改依赖
+```Groovy
+//compile 'com.easefun.polyv:polyvPlayer:2.2.2'//SDK核心包
+compile 'com.easefun.polyv:polyvPlayer:2.3.1'//SDK核心包
+//compile 'com.easefun.polyv:polyvPlayerABI:1.3.0'//SDK核心包 
+compile 'com.easefun.polyv:polyvPlayerABI:1.4.0'//SDK核心包 
+//compile 'com.easefun.polyv:polyvDownload:2.2.1'//SDK下载功能 
+compile 'com.easefun.polyv:polyvDownload:2.3.1'//SDK下载功能 
+//compile 'com.easefun.polyv:polyvSub:2.2.1'//弹幕、截图功能中使用
+compile 'com.easefun.polyv:polyvSub:2.3.1'//弹幕、截图功能中使用
+```
+
+### 升级源码包
+
+__jar和so都由maven仓库统一管理，通过依赖自动引入。__
+API文档请看[v2.2.2 API](http://repo.polyv.net/android/sdk/2.2.2/api/index.html)
+
 ### 2018-1-24 polyv-android-sdk-2.0.0-demo v2.2.2
 ### 功能完善&bug修复
 * 增加播放参数。

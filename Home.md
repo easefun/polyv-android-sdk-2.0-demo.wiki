@@ -1,5 +1,24 @@
 欢迎
 ===
+### 2018-5-24 polyv-android-sdk-2.0.0-demo v2.3.1.1
+### 功能完善&bug修复
+* 修复下载的视频播放出错的问题。
+
+### 已知未修复bug
+* 转存拼接视频无法正常播放完成。
+
+### 修改依赖
+```Groovy
+//compile 'com.easefun.polyv:polyvPlayer:2.3.1'//SDK核心包
+compile 'com.easefun.polyv:polyvPlayer:2.3.1.1'//SDK核心包
+```
+
+### 升级源码包
+* polyvPlayerSources2.3.1.jar -> polyvPlayerSources2.3.1.1.jar
+
+__jar和so都由maven仓库统一管理，通过依赖自动引入。__
+API文档请看[v2.3.1.1 API](http://repo.polyv.net/android/sdk/2.3.1.1/api/index.html)
+
 ### 2018-5-18 polyv-android-sdk-2.0.0-demo v2.3.1
 ### 新增功能
 * 下载增加一些SD卡的错误判断和错误类型。见`PolyvErrorMessageUtils`。

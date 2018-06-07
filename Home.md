@@ -1,5 +1,36 @@
 欢迎
 ===
+### 2018-6-7 polyv-android-sdk-2.0.0-demo v2.3.3
+### 新增功能
+* 添加音视频切换功能
+
+### 新增接口/字段
+* `PolyvVideoView` 新增 `setPriorityMode`，`changeMode`，`getCurrentMode`，`setOnChangeModeListener` 接口
+* `PolyvPlayErrorReason` 新增 `AUDIO_URL_EMPTY`，`NOT_LOCAL_AUDIO`，`CAN_NOT_CHANGE_AUDIO`，`CAN_NOT_CHANGE_VIDEO`，`LOCAL_AUDIO_ERROR` 字段
+
+### 功能完善&bug修复
+* 优化下载普通视频的进度回调
+* 优化播放视频断网时的处理
+
+### 已知未修复bug
+* 转存拼接视频无法正常播放完成。
+
+### 修改依赖
+```Groovy
+//compile 'com.easefun.polyv:polyvPlayer:2.3.2'//SDK核心包
+compile 'com.easefun.polyv:polyvPlayer:2.3.3'//SDK核心包
+//compile 'com.easefun.polyv:polyvDownload:2.3.1'//SDK下载功能 
+compile 'com.easefun.polyv:polyvDownload:2.3.3'//SDK下载功能 
+compile 'de.hdodenhof:circleimageview:2.2.0'//圆形imageview，音频封面图使用，新增
+```
+
+### 升级源码包
+* polyvPlayerSources2.3.2.jar -> polyvPlayerSources2.3.3.jar
+* polyvDownloadSources2.3.1.jar -> polyvDownloadSources2.3.3.jar
+
+__jar和so都由maven仓库统一管理，通过依赖自动引入。__
+API文档请看[v2.3.3 API](http://repo.polyv.net/android/sdk/2.3.3/api/index.html)
+
 ### 2018-5-24 polyv-android-sdk-2.0.0-demo v2.3.2
 ### 功能完善&bug修复
 * 修复下载的视频播放出错的问题。

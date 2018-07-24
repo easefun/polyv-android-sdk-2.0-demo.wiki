@@ -2,34 +2,34 @@
 ===
 ===
 ### 2018-7-24 polyv-android-sdk-2.0.0-demo v2.4.0
+### 2018-7-24 polyv-android-sdk-2.0.0-demo v2.4.0
 ### 新增功能
 * 添加音视频切换功能
 
 ### 新增接口/字段
+* 视频缓存机制重构，在`PolyvApplication`中的`setDownloadDir()`方法。
+*       修复插入SD卡后，内部（不可移除）存储中的视频无法播放的问题
+*       采用新接口获取存储路径。在`PolyvStorageUtils`类中。
+* `PolyvSDKClient`中新增`getSubDirList()`，`setSubDirList(ArrayList<File>)`接口。
 * `PolyvVideoView` 新增 `setVidWithStudentId` 接口
 
 ### 功能完善&bug修复
-* 点播Android SDK 增加播放失败重试逻辑v2
-* 点播Android SDK 全面增强优化HttpDNS在SDK中的应用
-* 点播Android SDK 增加发送日志到服务器
-* 优化退出造成资源不足的问题
-* 下载视频ZIP解压优化
-* QOS viewlog 错误日志接口请求带上viewerId，点播视频
-* 播放某些视频开头会有马赛克
-* 视频开始播放时触发横屏显示，点击屏幕后显示所有操作按钮的界面
+* 优化播放失败重试逻辑。
+* 优化localDNS无法解析域名导致播放视频失败的问题。
+* 优化退出造成资源不足的问题。
+* 优化视频下载资源解压逻辑。
 * 优化播放器销毁时的清除逻辑。
 * 视频缓存机制重构。
-* 视频获取总时长优化
-* 优化问答界面
-
-### 已知未修复bug
-* 修复转存拼接视频不能正常播放完成的问题。
+* 视频获取总时长优化。
+* 优化问答界面。
+* 修复播放某些视频开头会有马赛克的问题。
+* 修复视频开始播放时触发横屏显示，点击屏幕后显示所有操作按钮的界面。见`polyv_controller_media_center_set.xml`。
 
 ### 修改依赖
 ```Groovy
- compile 'com.easefun.polyv:polyvPlayer:2.4.0'//SDK核心包
- compile 'com.easefun.polyv:polyvPlayerABI:1.6.0'//SDK核心包
-  compile 'com.easefun.polyv:polyvDownload:2.4.0'//SDK下载功能
+compile 'com.easefun.polyv:polyvPlayer:2.4.0'//SDK核心包
+compile 'com.easefun.polyv:polyvPlayerABI:1.6.0'//SDK核心包
+compile 'com.easefun.polyv:polyvDownload:2.4.0'//SDK下载功能
 ```
 ### 升级源码包
 * polyvPlayerSources2.3.3.jar -> polyvPlayerSources2.4.0.jar

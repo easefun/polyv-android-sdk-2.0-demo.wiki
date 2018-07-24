@@ -36,6 +36,9 @@ compile 'com.easefun.polyv:polyvDownload:2.4.0'//SDK下载功能
 * polyvPlayerSources2.3.3.jar -> polyvPlayerSources2.4.0.jar
 * polyvDownloadSources2.3.3.jar -> polyvDownloadSources2.4.0.jar
 
+__jar和so都由maven仓库统一管理，通过依赖自动引入。__
+API文档请看[v2.4.0 API](http://repo.polyv.net/android/sdk/2.4.0/api/index.html)
+
 ### 2018-6-7 polyv-android-sdk-2.0.0-demo v2.3.3
 ### 新增功能
 * 添加音视频切换功能

@@ -1,5 +1,40 @@
 欢迎
 ===
+===
+### 2018-7-24 polyv-android-sdk-2.0.0-demo v2.4.0
+### 新增功能
+* 添加音视频切换功能
+
+### 新增接口/字段
+* `PolyvVideoView` 新增 `setVidWithStudentId` 接口
+
+### 功能完善&bug修复
+1.点播Android SDK 增加播放失败重试逻辑v2
+2.点播Android SDK 全面增强优化HttpDNS在SDK中的应用
+3.点播Android SDK 增加发送日志到服务器
+4.优化退出造成资源不足的问题
+5.下载视频ZIP解压优化
+6.QOS viewlog 错误日志接口请求带上viewerId，点播视频
+7.播放某些视频开头会有马赛克
+8.视频开始播放时触发横屏显示，点击屏幕后显示所有操作按钮的界面
+9优化播放器销毁时的清除逻辑。
+10.视频缓存机制重构。
+11.视频获取总时长优化
+12.优化问答界面
+
+### 已知未修复bug
+* 修复转存拼接视频不能正常播放完成的问题。
+
+### 修改依赖
+```Groovy
+ compile 'com.easefun.polyv:polyvPlayer:2.4.0'//SDK核心包
+ compile 'com.easefun.polyv:polyvPlayerABI:1.6.0'//SDK核心包
+  compile 'com.easefun.polyv:polyvDownload:2.4.0'//SDK下载功能
+```
+### 升级源码包
+* polyvPlayerSources2.3.3.jar -> polyvPlayerSources2.4.0.jar
+* polyvDownloadSources2.3.3.jar -> polyvDownloadSources2.4.0.jar
+
 ### 2018-6-7 polyv-android-sdk-2.0.0-demo v2.3.3
 ### 新增功能
 * 添加音视频切换功能

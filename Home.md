@@ -1,7 +1,5 @@
 欢迎
 ===
-===
-### 2018-7-24 polyv-android-sdk-2.0.0-demo v2.4.0
 ### 2018-7-24 polyv-android-sdk-2.0.0-demo v2.4.0
 ### 新增功能
 * 添加音视频切换功能

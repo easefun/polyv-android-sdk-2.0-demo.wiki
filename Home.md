@@ -25,8 +25,11 @@
 
 ### 修改依赖
 ```Groovy
+//compile 'com.easefun.polyv:polyvPlayer:2.3.3'//SDK核心包
 compile 'com.easefun.polyv:polyvPlayer:2.4.0'//SDK核心包
+//compile 'com.easefun.polyv:polyvPlayerABI:1.4.0'//SDK核心包 
 compile 'com.easefun.polyv:polyvPlayerABI:1.6.0'//SDK核心包
+//compile 'com.easefun.polyv:polyvDownload:2.3.3'//SDK下载功能 
 compile 'com.easefun.polyv:polyvDownload:2.4.0'//SDK下载功能
 ```
 ### 升级源码包

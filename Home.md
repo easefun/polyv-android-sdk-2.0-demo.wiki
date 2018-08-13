@@ -1,5 +1,38 @@
 欢迎
 ===
+### 2018-8-13 polyv-android-sdk-2.0.0-demo v2.5.0
+### 新增功能
+* demo中添加下载队列功能。
+
+### 功能完善&bug修复
+* 修复音频播放异常时，播放进度没有保存的问题。
+* 修复demo中音频播放异常时，重新播放不显示封面图的问题。
+* 修改demo中分享的文本内容。
+* 修正demo中错误提示的错别字。见`PolyvErrorMessageUtils`。
+
+### 新增接口/字段
+* 下载增加回调视频信息的接口。`PolyvDownloader`中新增`setPolyvDownloadVideoInfoListener(IPolyvDownloaderVideoInfoListener l)`监听方法。
+
+### 修改依赖
+```Groovy
+//compile 'com.easefun.polyv:polyvPlayer:2.4.0'//SDK核心包
+compile 'com.easefun.polyv:polyvPlayer:2.5.0'//SDK核心包
+//compile 'com.easefun.polyv:polyvDownload:2.4.0'//SDK下载功能 
+compile 'com.easefun.polyv:polyvDownload:2.5.0'//SDK下载功能
+```
+
+### 新增依赖
+```Groovy
+compile "com.daimajia.swipelayout:library:1.2.0@aar"//demo中下载列表使用
+```
+
+### 升级源码包
+* polyvPlayerSources2.4.0.jar -> polyvPlayerSources2.5.0.jar
+* polyvDownloadSources2.4.0.jar -> polyvDownloadSources2.5.0.jar
+
+__jar和so都由maven仓库统一管理，通过依赖自动引入。__
+API文档请看[v2.5.0 API](http://repo.polyv.net/android/sdk/2.5.0/api/index.html)
+
 ### 2018-7-24 polyv-android-sdk-2.0.0-demo v2.4.0
 ### 新增功能
 * 添加音视频切换功能

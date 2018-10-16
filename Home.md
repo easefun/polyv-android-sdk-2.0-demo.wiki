@@ -1,5 +1,29 @@
 欢迎
 ===
+### 2018-10-16 polyv-android-sdk-2.0.0-demo v2.5.2
+### 新增功能
+* 添加视频打点功能
+
+### 功能完善&bug修复
+* 修复网络截图的默认保存路径无法写入的问题
+* 修复问答答错后回退到0秒不生效的问题
+* 更新获取/发送弹幕接口的请求地址
+
+### 修改依赖
+```Groovy
+//compile 'com.easefun.polyv:polyvPlayer:2.5.1'//SDK核心包
+compile 'com.easefun.polyv:polyvPlayer:2.5.2'//SDK核心包
+//compile 'com.easefun.polyv:polyvSub:2.3.1'//弹幕、截图功能中使用
+compile 'com.easefun.polyv:polyvSub:2.5.2'
+```
+
+### 升级源码包
+* polyvPlayerSources2.5.1.jar -> polyvPlayerSources2.5.2.jar
+* polyvSubSources2.5.1.jar -> polyvSubSources2.5.2.jar
+
+__jar和so都由maven仓库统一管理，通过依赖自动引入。__
+API文档请看[v2.5.2 API](http://repo.polyv.net/android/sdk/2.5.2/api/index.html)
+
 ### 2018-8-23 polyv-android-sdk-2.0.0-demo v2.5.1
 ### 功能完善&bug修复
 * 修复错误日志异常输出的问题

@@ -12,6 +12,7 @@
 * 修复播放视频偶尔发生崩溃的问题
 * 优化切换视频黑色背景覆盖不完全的问题
 * 修复字幕的初始化选择及顺序不正确的问题
+* 动态更新httpdns刷新时间
 
 ### 修改依赖
 ```Groovy
@@ -22,7 +23,7 @@ compile 'com.easefun.polyv:polyvPlayerABI:1.6.1'//SDK核心包
 ```
 
 ### 其他
-* 由于使用依赖的方式可以下载并关联源码包，因此把源码包目录移除了
+* 由于现在使用依赖的方式可以下载并关联源码包，因此把之前的源码包移除了
 
 __jar和so都由maven仓库统一管理，通过依赖自动引入。__
 API文档请看[v2.6.0 API](http://repo.polyv.net/android/sdk/2.6.0/api/index.html)

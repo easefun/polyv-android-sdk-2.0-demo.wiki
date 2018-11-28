@@ -4,6 +4,9 @@
 ### 新增功能
 * 添加支持顶部字幕的功能
 * 添加设置播放超时及缓冲超时的功能
+
+### 新增接口
+* `PolyvVodPlayerUtil`中增加获取视频观看进度`lastPositionWithVid`，获取视频观看进度保存时间戳`lastPositionTimestampWithVid`方法
 * 添加验证本地视频有效性的方法
 
 ### 功能完善&bug修复
@@ -13,6 +16,9 @@
 * 优化切换视频黑色背景覆盖不完全的问题
 * 修复字幕的初始化选择及顺序不正确的问题
 * 动态更新httpdns刷新时间
+* 修改数据库降级会崩溃的问题
+* 播放异常不再回调`CHANGE_EQUAL_BITRATE`，`EXCEPTION_COMPLETION`，更新`PolyvErrorMessageUtils`文件
+* 统一播放器错误。见`PolyvPlayerActivity`中`videoView.setOnErrorListener`设置部分，有详细注释
 
 ### 修改依赖
 ```Groovy

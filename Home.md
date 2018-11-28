@@ -25,7 +25,7 @@ compile 'com.easefun.polyv:polyvPlayerABI:1.6.1'//SDK核心包
 * 由于使用依赖的方式可以下载并关联源码包，因此把源码包目录移除了
 
 __jar和so都由maven仓库统一管理，通过依赖自动引入。__
-API文档请看[v2.5.2 API](http://repo.polyv.net/android/sdk/2.5.2/api/index.html)
+API文档请看[v2.6.0 API](http://repo.polyv.net/android/sdk/2.6.0/api/index.html)
 
 ### 2018-10-16 polyv-android-sdk-2.0.0-demo v2.5.2
 ### 新增功能

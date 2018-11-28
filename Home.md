@@ -16,7 +16,7 @@
 * 修复字幕的初始化选择及顺序不正确的问题
 * 动态更新httpdns刷新时间
 * 修改数据库降级会崩溃的问题
-* 播放异常不再回调`CHANGE_EQUAL_BITRATE`，`EXCEPTION_COMPLETION`，更新`PolyvErrorMessageUtils`文件
+* 播放异常不再回调`PolyvPlayErrorReason.CHANGE_EQUAL_BITRATE`，`PolyvPlayErrorReason.EXCEPTION_COMPLETION`，更新`PolyvErrorMessageUtils`文件
 * 统一播放器错误。见`PolyvPlayerActivity`中`videoView.setOnErrorListener`设置部分，有详细注释
 
 ### 修改依赖

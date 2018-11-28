@@ -7,7 +7,6 @@
 
 ### 新增接口
 * `PolyvVodPlayerUtil`中增加获取视频观看进度`lastPositionWithVid`，获取视频观看进度保存时间戳`lastPositionTimestampWithVid`方法
-* 添加验证本地视频有效性的方法
 
 ### 功能完善&bug修复
 * 优化播放/下载视频偶尔会出现20016报错的问题

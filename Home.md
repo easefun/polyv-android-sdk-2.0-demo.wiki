@@ -1,5 +1,19 @@
 欢迎
 ===
+### 2018-12-06 polyv-android-sdk-2.0.0-demo v2.6.1
+### 功能完善&bug修复
+* 修复播放器释放后可能会引发崩溃问题
+* 完善播放器加载超时的相关逻辑
+
+### 修改依赖
+```Groovy
+//compile 'com.easefun.polyv:polyvPlayer:2.6.0'//SDK核心包
+compile 'com.easefun.polyv:polyvPlayer:2.6.1'//SDK核心包
+```
+
+__jar和so都由maven仓库统一管理，通过依赖自动引入。__
+API文档请看[v2.6.1 API](http://repo.polyv.net/android/sdk/2.6.1/api/index.html)
+
 ### 2018-11-28 polyv-android-sdk-2.0.0-demo v2.6.0
 ### 新增功能
 * 添加支持顶部字幕的功能

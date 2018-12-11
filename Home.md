@@ -11,10 +11,10 @@
 compile 'com.easefun.polyv:polyvPlayer:2.6.1'//SDK核心包
 ```
 
-__升级Gradle version 4.10.2__
+__升级Gradle version 4.10.2__<br/>
 __升级Gradle Plugin verion 3.0.1__
 
-__jar和so都由maven仓库统一管理，通过依赖自动引入。__
+__jar和so都由maven仓库统一管理，通过依赖自动引入。__<br/>
 API文档请看[v2.6.1 API](http://repo.polyv.net/android/sdk/2.6.1/api/index.html)
 
 ### 2018-11-28 polyv-android-sdk-2.0.0-demo v2.6.0

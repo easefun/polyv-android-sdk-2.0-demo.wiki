@@ -1,5 +1,59 @@
 欢迎
 ===
+### 2019-01-08 polyv-android-sdk-2.0.0-demo v2.7.0
+### 新增功能
+* 添加视频竖屏锁屏功能
+* SDK增加投屏功能
+
+### 功能完善&bug修复
+* 优化SDK 切换倍速再更换清晰度后会还原一倍速度的问题
+* 点播视频答题选项卡样式优化
+* 优化下载视频逻辑
+* 完善mp4视频播放异常时的处理逻辑
+* mp3源文件播放时添加显示首图
+* 修复当视频仅有片尾广告时播放异常的情况
+* 添加可以控制进入后台时是否能继续播放
+* 添加在播放器的暂停回调里暂停弹幕
+
+### 新增配置
+* 投屏相关：build.gradle里的投屏依赖库，libs里的投屏所需核心库，proguard-rules里的投屏混淆配置，PolyvApplication里的投屏初始化配置。
+
+### 修改依赖
+```Groovy
+//compile 'com.easefun.polyv:polyvPlayer:2.6.1'//SDK核心包
+compile 'com.easefun.polyv:polyvPlayer:2.7.0'//SDK核心包
+//compile 'com.easefun.polyv:polyvPlayerABI:1.6.1'//SDK核心包
+compile 'com.easefun.polyv:polyvPlayerABI:1.7.0'//SDK核心包
+//compile 'com.easefun.polyv:polyvDownload:2.5.0'//SDK下载功能
+compile 'com.easefun.polyv:polyvDownload:2.6.0'//SDK下载功能
+compile 'com.easefun.polyv:polyvScreencast:0.1.0'//SDK投屏功能
+```
+
+
+### 新增混淆
+```
+###jmdns
+-keep class javax.jmdns.** { *; }
+-dontwarn javax.jmdns.**
+
+###CyberGarage-upnp
+-keep class org.cybergarage.** { *; }
+-dontwarn org.cybergarage.**
+
+###plist
+-keep class com.dd.plist.** { *; }
+-dontwarn com.dd.plist.**
+
+###Lebo
+-keep class com.hpplay.**{*;}
+-keep class com.hpplay.**$*{*;}
+-dontwarn com.hpplay.**
+```
+
+__jar和so都由maven仓库统一管理，通过依赖自动引入。__<br/>
+
+API文档请看[v2.7.0 API](http://repo.polyv.net/android/sdk/2.7.0/api/index.html)
+
 ### 2018-12-11 polyv-android-sdk-2.0.0-demo v2.6.1
 ### 功能完善&bug修复
 * 修复播放器释放后可能会引发崩溃问题

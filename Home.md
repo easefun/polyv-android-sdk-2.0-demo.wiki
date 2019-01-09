@@ -1,6 +1,9 @@
 欢迎
 ===
 ### 2019-01-08 polyv-android-sdk-2.0.0-demo v2.7.0
+### 设置学员唯一标识
+__请调用`PolyvSDKClient`的`setViewerId`方法设置学员唯一标识。可以获得Polyv更好的技术支持服务，设置学员唯一标识的[意义点这里](https://github.com/easefun/polyv-android-sdk-2.0-demo/wiki/10.设置学员唯一标识的意义)__。
+
 ### 新增功能
 * 添加视频横屏锁屏功能
 * SDK增加投屏功能

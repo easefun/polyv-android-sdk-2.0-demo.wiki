@@ -28,6 +28,24 @@ __请调用`PolyvSDKClient`的`setViewerId`方法设置学员唯一标识。可�
 * 修复上传功能在选择文件之后可能会发生闪退的问题。
 * video数据库升级，解决部分客户的升级问题。
 
+### 增删配置
+* 投屏相关：添加<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />权限
+* 投屏相关：移除sdk-lecast-release.aar，现在由polyvScreencast:0.2.0导入
+
+### 修改依赖
+```Groovy
+//compile 'com.easefun.polyv:polyvPlayer:2.7.0'//SDK核心包
+compile 'com.easefun.polyv:polyvPlayer:2.7.1'//SDK核心包
+//compile 'com.easefun.polyv:polyvPlayerABI:1.7.0'//SDK核心包
+compile 'com.easefun.polyv:polyvPlayerABI:1.7.1'//SDK核心包
+//compile 'com.easefun.polyv:polyvDownload:2.6.0'//SDK下载功能
+compile 'com.easefun.polyv:polyvDownload:2.7.0'//SDK下载功能
+//compile 'com.easefun.polyv:polyvScreencast:0.1.0'//SDK投屏功能
+compile 'com.easefun.polyv:polyvScreencast:0.2.0'//SDK投屏功能
+//compile 'com.easefun.polyv:polyvUpload:2.2.1'//SDK上传功能
+compile 'com.easefun.polyv:polyvUpload:2.2.2'//SDK上传功能
+```
+
 __jar和so都由maven仓库统一管理，通过依赖自动引入。__<br/>
 
 API文档请看[v2.7.1 API](http://repo.polyv.net/android/sdk/2.7.1/api/index.html)

@@ -29,7 +29,7 @@ __请调用`PolyvSDKClient`的`setViewerId`方法设置学员唯一标识。可�
 * video数据库升级，解决部分客户的升级问题。
 
 ### 增删配置
-* 投屏相关：添加<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />权限
+* 投屏相关：添加 <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" /> 权限
 * 投屏相关：移除sdk-lecast-release.aar，现在由polyvScreencast:0.2.0导入
 
 ### 修改依赖

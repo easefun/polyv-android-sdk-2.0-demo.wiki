@@ -1,5 +1,37 @@
 欢迎
 ===
+### 2019-03-05 polyv-android-sdk-2.0.0-demo v2.7.1
+### 设置学员唯一标识
+__请调用`PolyvSDKClient`的`setViewerId`方法设置学员唯一标识。可以获得Polyv更好的技术支持服务，设置学员唯一标识的[意义点这里](https://github.com/easefun/polyv-android-sdk-2.0-demo/wiki/10.设置学员唯一标识的意义)__。
+
+### 新增接口
+* [PolyvDownloader](http://repo.polyv.net/android/sdk/2.7.1/api/com/easefun/polyvsdk/PolyvDownloader.html)新增[setPolyvDownloadProressListener2](http://repo.polyv.net/android/sdk/2.7.1/api/com/easefun/polyvsdk/download/IPolyvDownloaderListenerEvent.html#setPolyvDownloadProressListener2-com.easefun.polyvsdk.download.listener.IPolyvDownloaderProgressListener2-)监听回调接口。用于解决下载视频无法删除的问题。
+* [PolyvDownloader](http://repo.polyv.net/android/sdk/2.7.1/api/com/easefun/polyvsdk/PolyvDownloader.html)新增[setPolyvDownloadUnzipListener](http://repo.polyv.net/android/sdk/2.7.1/api/com/easefun/polyvsdk/download/IPolyvDownloaderListenerEvent.html#setPolyvDownloadUnzipListener-com.easefun.polyvsdk.download.listener.IPolyvDownloaderUnzipListener-)监听回调接口。用于回调加密视频的解压进度。
+* 添加验证本地视频有效性的方法，使用 `PolyvVideoUtil.validateLocalVideo`。
+
+### 新增功能
+* 添加多线路切换的功能，使用 `PolyvVideoView.changeRoute`。
+* 添加精准seek的功能，使用 `PolyvVideoView.setSeekType`。
+* 添加防录屏功能，使用 `PolyvVideoView.disableScreenCAP`。
+
+### 功能完善&bug修复
+* 优化播放失败重试逻辑。
+* 优化下载进度回调。见[IPolyvDownloaderProgressListener](http://repo.polyv.net/android/sdk/2.7.1/api/com/easefun/polyvsdk/download/listener/IPolyvDownloaderProgressListener.html#onDownload-long-long-)、[IPolyvDownloaderProgressListener2](http://repo.polyv.net/android/sdk/2.7.1/api/com/easefun/polyvsdk/download/listener/IPolyvDownloaderProgressListener2.html)。
+* 调整下载速度回调间隔时间默认为1秒。
+* 修复开启自动续播时，视频播放完成后保存了播放进度，导致下次进入无法播放的问题。
+* 优化SDK中数据库操作偶发异常的问题。
+* 小窗播放时添加设置控件的显示状态。
+* 修复退出播放界面时，视频可能还在播放的问题。
+* 添加点击打点进度条可以触发seek。
+* 优化在onPrepared回调中使用seek方法的逻辑。
+* 修复android9.0投屏功能获取网络类型不正确的问题。
+* 修复上传功能在选择文件之后可能会发生闪退的问题。
+* video数据库升级，解决部分客户的升级问题。
+
+__jar和so都由maven仓库统一管理，通过依赖自动引入。__<br/>
+
+API文档请看[v2.7.1 API](http://repo.polyv.net/android/sdk/2.7.1/api/index.html)
+
 ### 2019-01-08 polyv-android-sdk-2.0.0-demo v2.7.0
 ### 设置学员唯一标识
 __请调用`PolyvSDKClient`的`setViewerId`方法设置学员唯一标识。可以获得Polyv更好的技术支持服务，设置学员唯一标识的[意义点这里](https://github.com/easefun/polyv-android-sdk-2.0-demo/wiki/10.设置学员唯一标识的意义)__。

@@ -2,12 +2,15 @@
 ===
 ### 2019-03-05 polyv-android-sdk-2.0.0-demo v2.7.1
 ### 设置学员唯一标识
-__请调用`PolyvSDKClient`的`setViewerId`方法设置学员唯一标识。可以获得Polyv更好的技术支持服务，设置学员唯一标识的[意义点这里](https://github.com/easefun/polyv-android-sdk-2.0-demo/wiki/10.设置学员唯一标识的意义)__。
+__请调用`PolyvSDKClient`的[setViewerId](
+http://repo.polyv.net/android/sdk/2.7.1/api/com/easefun/polyvsdk/PolyvSDKClient.html#setViewerId-java.lang.String-)方法设置学员唯一标识。可以获得Polyv更好的技术支持服务，设置学员唯一标识的[意义点这里](https://github.com/easefun/polyv-android-sdk-2.0-demo/wiki/10.设置学员唯一标识的意义)__。
 
 ### 新增接口
 * [PolyvDownloader](http://repo.polyv.net/android/sdk/2.7.1/api/com/easefun/polyvsdk/PolyvDownloader.html)新增[setPolyvDownloadProressListener2](http://repo.polyv.net/android/sdk/2.7.1/api/com/easefun/polyvsdk/download/IPolyvDownloaderListenerEvent.html#setPolyvDownloadProressListener2-com.easefun.polyvsdk.download.listener.IPolyvDownloaderProgressListener2-)监听回调接口。用于解决下载视频无法删除的问题。
 * [PolyvDownloader](http://repo.polyv.net/android/sdk/2.7.1/api/com/easefun/polyvsdk/PolyvDownloader.html)新增[setPolyvDownloadUnzipListener](http://repo.polyv.net/android/sdk/2.7.1/api/com/easefun/polyvsdk/download/IPolyvDownloaderListenerEvent.html#setPolyvDownloadUnzipListener-com.easefun.polyvsdk.download.listener.IPolyvDownloaderUnzipListener-)监听回调接口。用于回调加密视频的解压进度。
-* 添加验证本地视频有效性的方法，使用 `PolyvVideoUtil.validateLocalVideo`。
+* 添加验证本地视频有效性的方法，使用 [PolyvVideoUtil](
+http://repo.polyv.net/android/sdk/2.7.1/api/com/easefun/polyvsdk/video/PolyvVideoUtil.html).[validateLocalVideo](
+http://repo.polyv.net/android/sdk/2.7.1/api/com/easefun/polyvsdk/video/PolyvVideoUtil.html#validateLocalVideo-java.lang.String-)。
 
 ### 新增功能
 * 添加多线路切换的功能，使用 `PolyvVideoView.changeRoute`。

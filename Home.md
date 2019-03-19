@@ -140,7 +140,8 @@ API文档请看[v2.6.1 API](http://repo.polyv.net/android/sdk/2.6.1/api/index.ht
 * 修复字幕的初始化选择及顺序不正确的问题
 * 动态更新httpdns刷新时间
 * 修改数据库降级会崩溃的问题
-* 播放异常不再回调`PolyvPlayErrorReason.CHANGE_EQUAL_BITRATE`（30007），`PolyvPlayErrorReason.EXCEPTION_COMPLETION`（30017），更新`PolyvErrorMessageUtils`文件
+* 播放过程中切换相同码率，调整为不做处理，也不会回调`PolyvPlayErrorReason.CHANGE_EQUAL_BITRATE`（30007）异常
+* 播放过程中因为弱网或者断网，调整为不回调`PolyvPlayErrorReason.EXCEPTION_COMPLETION`（30017）异常，而是播放器停留在当前画面
 * 统一播放器错误。见`PolyvPlayerActivity`中`videoView.setOnErrorListener`设置部分，有详细注释
 
 ### 修改依赖

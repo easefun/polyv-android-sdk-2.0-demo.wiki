@@ -7,30 +7,30 @@ http://repo.polyv.net/android/sdk/2.7.3/api/com/easefun/polyvsdk/PolyvSDKClient.
 
 ### 新增接口
 * PolyvSDKClient新增[setViewerInfo](http://repo.polyv.net/android/sdk/2.7.3/api/com/easefun/polyvsdk/PolyvSDKClient.html#setViewerInfo-com.easefun.polyvsdk.po.PolyvViewerInfo-)方法。为支持各端接口统一。
-* `PolyvDownloaderManager`新增`getPolyvDownloader(vid, bitrate, fileType)`, `isWaitingDownload(vid, bitrate, fileType)`, `clearPolyvDownload(vid, bitrate, fileType)`, `getKey(vid, bitrate, fileType)`方法。
-* `PolyvDownloader`新增`FILE_VIDEO`, `FILE_AUDIO`字段，新增`delete`方法。
-* `PolyvDownloaderUtils`新增`deleteAudio`, `delete(vid, bitrate, fileType)`方法。
-* `PolyvVideoUtil`新增`validateMP3Audio`方法。
-* `PolyvVideoVO`新增`getFileSizeMatchFileType(bitrate, fileType)`方法。
-* `PolyvDownloaderErrorReason`新增`AUDIO_NOT_EXIST`字段。
+* `PolyvDownloaderManager` 新增 `getPolyvDownloader(vid, bitrate, fileType)`, `isWaitingDownload(vid, bitrate, fileType)`, `clearPolyvDownload(vid, bitrate, fileType)`, `getKey(vid, bitrate, fileType)` 方法。
+* `PolyvDownloader` 新增 `FILE_VIDEO`, `FILE_AUDIO` 字段，新增 `delete` 方法。
+* `PolyvDownloaderUtils` 新增 `deleteAudio`, `delete(vid, bitrate, fileType)` 方法。
+* `PolyvVideoUtil` 新增 `validateMP3Audio` 方法。
+* `PolyvVideoVO` 新增 `getFileSizeMatchFileType(bitrate, fileType)` 方法。
+* `PolyvDownloaderErrorReason` 新增 `AUDIO_NOT_EXIST` 字段。
 
 ### 新增功能
-* 添加双击手势控制播放器暂停及播放，参考`PolyvPlayerActivity`里`videoView.setOnGestureDoubleClickListener`的使用。
-* 添加播放视频前的网络类型检测及提示，参考`PolyvPlayerActivity`里`PolyvNetworkDetection`的使用。
-* 添加下载音频的功能，使用`PolyvDownloaderManager.getPolyvDownloader(vid, bitrate, fileType)`方法。
+* 添加双击手势控制播放器暂停及播放，参考 `PolyvPlayerActivity` 里 `videoView.setOnGestureDoubleClickListener` 的使用。
+* 添加播放视频前的网络类型检测及提示，参考 `PolyvPlayerActivity` 里 `PolyvNetworkDetection` 的使用。
+* 添加下载音频的功能，使用 `PolyvDownloaderManager.getPolyvDownloader(vid, bitrate, fileType)` 方法。
 
 ### 功能完善&bug修复
 * 优化了视频播放失败的错误交互逻辑。为了提升用户体验，见`PolyvPlayerPlayErrorView`、`PolyvPlayerPlayRouteView`、更新错误提示`PolyvErrorMessageUtils`内容。
 * 修复同时批量下载视频时，偶尔会出现几个视频无法播放问题。
 * 修复播放直播转存视频过程中断网，进度条会跳到最后的问题。
 * 修复多账户功能中，非加密视频无法下载的问题。
-* 添加设置滚动跑马灯再次出现的间隔，参考`PolyvPlayerActivity`里`videoView.setMarqueeView`里的`setReappearTime`方法。
+* 添加设置滚动跑马灯再次出现的间隔，参考 `PolyvPlayerActivity` 的 `videoView.setMarqueeView` 里的 `setReappearTime` 方法。
 * 调整统计观看时长的计算规则。
-* 问答区分单选多选及相关优化，参考`PolyvPlayerAnswerView`。
+* 问答区分单选多选及相关优化，参考 `PolyvPlayerAnswerView` 的更改。
 * 优化调整声音/亮度的手势触发位置。
 * 弹幕库升级。
 * video数据库升级。
-* `PolyvErrorMessageUtils`里增加音频下载的错误提示类型。
+* `PolyvErrorMessageUtils` 增加音频下载的错误提示类型。
 
 ### 修改依赖
 ```Groovy

@@ -8,7 +8,7 @@ http://repo.polyv.net/android/sdk/2.7.3/api/com/easefun/polyvsdk/PolyvSDKClient.
 ### 新增接口
 * PolyvSDKClient新增[setViewerInfo](http://repo.polyv.net/android/sdk/2.7.3/api/com/easefun/polyvsdk/PolyvSDKClient.html#setViewerInfo-com.easefun.polyvsdk.po.PolyvViewerInfo-)方法。为支持各端接口统一。
 
-### 新增音频下载功能相关接口
+### 新增音频下载相关接口
 * `PolyvDownloaderManager` 新增 `getPolyvDownloader(vid, bitrate, fileType)`, `isWaitingDownload(vid, bitrate, fileType)`, `clearPolyvDownload(vid, bitrate, fileType)`, `getKey(vid, bitrate, fileType)` 方法。
 * `PolyvDownloader` 新增 `FILE_VIDEO`, `FILE_AUDIO` 字段，新增 `delete` 方法。
 * `PolyvDownloaderUtils` 新增 `deleteAudio`, `delete(vid, bitrate, fileType)` 方法。

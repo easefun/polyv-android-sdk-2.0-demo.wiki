@@ -19,7 +19,7 @@ http://repo.polyv.net/android/sdk/2.7.3/api/com/easefun/polyvsdk/PolyvSDKClient.
 ### 新增功能
 * 添加双击手势控制播放器暂停及播放，参考 `PolyvPlayerActivity` 里 `videoView.setOnGestureDoubleClickListener` 的使用。
 * 添加播放视频前的网络类型检测及提示，参考 `PolyvPlayerActivity` 里 `PolyvNetworkDetection` 的使用。
-* 添加下载音频的功能，使用 `PolyvDownloaderManager.getPolyvDownloader(vid, bitrate, fileType)` 方法。
+* 添加下载音频的功能，参考 `PolyvDownloadListViewAdapter` 里 `PolyvDownloaderManager.getPolyvDownloader(vid, bitrate, fileType)` 的使用。
 
 ### 功能完善&bug修复
 * 优化了视频播放失败的错误交互逻辑。为了提升用户体验，见`PolyvPlayerPlayErrorView`、`PolyvPlayerPlayRouteView`、更新错误提示`PolyvErrorMessageUtils`内容。

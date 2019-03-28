@@ -30,8 +30,8 @@ http://repo.polyv.net/android/sdk/2.7.3/api/com/easefun/polyvsdk/PolyvSDKClient.
 * 调整统计观看时长的计算规则。
 * 问答区分单选多选及相关优化，参考 `PolyvPlayerAnswerView` 的更改。
 * 优化调整声音/亮度的手势触发位置。
-* 弹幕库升级。
-* video数据库升级。
+* 弹幕库升级。解决部分客户集成云课堂sdk弹幕库版本冲突的问题。
+* video数据库升级。解决部分客户sdk的升级问题。
 * `PolyvErrorMessageUtils` 增加音频下载的错误提示类型。
 
 ### 修改依赖

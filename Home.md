@@ -21,7 +21,7 @@ http://repo.polyv.net/android/sdk/2.7.3/api/com/easefun/polyvsdk/PolyvSDKClient.
 * 优化截图方式，无需再请求网络
 * 默认关闭加载超时、缓冲超时的功能，可以使用`setLoadTimeoutSecond`，`setBufferTimeoutSecond`方法开启
 
-###必要修改
+### 必要修改
 * 该版本播放器的渲染控件由SurfaceView更改为TextureView，由于渲染控件间的层级问题，如果是使用demo中的弹幕功能，那么弹幕的view需要更改为DanmakuView才能正常使用。
 
 ### 修改依赖

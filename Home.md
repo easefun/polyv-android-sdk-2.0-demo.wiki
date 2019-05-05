@@ -1,47 +1,5 @@
 欢迎
 ===
-### 2019-05-05 polyv-android-sdk-2.0.0-demo v2.8.0
-### 设置学员唯一标识
-__请调用`PolyvSDKClient`的[setViewerId](
-http://repo.polyv.net/android/sdk/2.7.3/api/com/easefun/polyvsdk/PolyvSDKClient.html#setViewerId-java.lang.String-)方法设置学员唯一标识。可以获得Polyv更好的技术支持服务，设置学员唯一标识的[意义点这里](https://github.com/easefun/polyv-android-sdk-2.0-demo/wiki/10.设置学员唯一标识的意义)__。
-
-### 新增接口
-* `PolyvVideoView`新增`screenshot`方法
-* `PolyvVideoView`新增`setLoadTimeoutSecond`，`setBufferTimeoutSecond`方法
-
-### 新增功能
-* 添加自定义问答的功能，参考`PolyvPlayerActivity`里`showCustomQuestion()`方法中的示例代码来使用
-* 增加多账户功能
-
-### 功能完善&bug修复
-* 优化httpdns
-* 补上了答题统计功能
-* 优化demo中下载和上传功能的数据库更新方式
-* 优化播放器暂停状态从后台回到前台时画面会被清除的问题
-* 优化截图方式，无需再请求网络
-* 默认关闭加载超时、缓冲超时的功能，可以使用`setLoadTimeoutSecond`，`setBufferTimeoutSecond`方法开启
-
-### 必要修改
-* 该版本播放器的渲染控件由SurfaceView更改为TextureView，由于渲染控件间的层级问题，如果是使用demo中的弹幕功能，那么弹幕的view需要更改为DanmakuView才能正常使用。
-
-### 修改依赖
-```Groovy
-//compile 'com.easefun.polyv:polyvPlayer:2.7.3'//SDK核心包
-compile 'com.easefun.polyv:polyvPlayer:2.8.0'//SDK核心包
-//compile 'com.easefun.polyv:polyvPlayerABI:1.7.1'//SDK核心包
-compile 'com.easefun.polyv:polyvPlayerABI:1.8.0'//SDK核心包
-//compile 'com.easefun.polyv:polyvDownload:2.7.3'//SDK下载功能
-compile 'com.easefun.polyv:polyvDownload:2.8.0'//SDK下载功能
-//compile 'com.easefun.polyv:polyvUpload:2.2.2'//SDK上传功能
-compile 'com.easefun.polyv:polyvUpload:2.2.3'//SDK上传功能
-//compile 'com.easefun.polyv:polyvSub:2.7.3'//弹幕、截图功能中使用
-compile 'com.easefun.polyv:polyvSub:2.8.0'//弹幕、截图功能中使用
-```
-
-__jar和so都由maven仓库统一管理，通过依赖自动引入。__<br/>
-
-API文档请看[v2.8.0 API](http://repo.polyv.net/android/sdk/2.8.0/api/index.html)
-
 ### 2019-03-28 polyv-android-sdk-2.0.0-demo v2.7.3
 ### 设置学员唯一标识
 __请调用`PolyvSDKClient`的[setViewerId](

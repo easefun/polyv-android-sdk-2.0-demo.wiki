@@ -3,7 +3,7 @@
 ### 2019-05-06 polyv-android-sdk-2.0.0-demo v2.8.0
 ### 设置学员唯一标识
 __请调用`PolyvSDKClient`的[setViewerId](
-http://repo.polyv.net/android/sdk/2.7.3/api/com/easefun/polyvsdk/PolyvSDKClient.html#setViewerId-java.lang.String-)方法设置学员唯一标识。可以获得Polyv更好的技术支持服务，设置学员唯一标识的[意义点这里](https://github.com/easefun/polyv-android-sdk-2.0-demo/wiki/10.设置学员唯一标识的意义)__。
+http://repo.polyv.net/android/sdk/2.8.0/api/com/easefun/polyvsdk/PolyvSDKClient.html#setViewerId-java.lang.String-)方法设置学员唯一标识。可以获得Polyv更好的技术支持服务，设置学员唯一标识的[意义点这里](https://github.com/easefun/polyv-android-sdk-2.0-demo/wiki/10.设置学员唯一标识的意义)__。
 
 ### 新增接口
 * [PolyvVideoView](http://repo.polyv.net/android/sdk/2.8.0/api/com/easefun/polyvsdk/video/PolyvVideoView.html)新增多个`screenshot`方法。

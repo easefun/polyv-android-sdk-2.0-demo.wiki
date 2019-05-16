@@ -27,6 +27,7 @@ http://repo.polyv.net/android/sdk/2.8.0/api/com/easefun/polyvsdk/PolyvSDKClient.
 
 ### 必要修改
 * 该版本播放器的渲染控件由SurfaceView更改为TextureView，由于渲染控件间的层级问题，如果是使用demo中的弹幕功能，那么弹幕的view需要更改为DanmakuView才能正常使用。
+* 该版本播放器内部不会主动调用保持屏幕常亮方法，可以在demo中使用view.setKeepScreenOn(true)方法来设置屏幕常亮。
 
 ### 修改依赖
 ```Groovy

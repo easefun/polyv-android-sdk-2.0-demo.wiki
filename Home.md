@@ -1,5 +1,36 @@
 欢迎
 ===
+### 2019-05-21 polyv-android-sdk-2.0.0-demo v2.8.1
+### 设置学员唯一标识
+__请调用`PolyvSDKClient`的[setViewerId](
+http://repo.polyv.net/android/sdk/2.8.1/api/com/easefun/polyvsdk/PolyvSDKClient.html#setViewerId-java.lang.String-)方法设置学员唯一标识。可以获得Polyv更好的技术支持服务，设置学员唯一标识的[意义点这里](https://github.com/easefun/polyv-android-sdk-2.0-demo/wiki/10.设置学员唯一标识的意义)__。
+
+### 新增接口
+* [PolyvVideoView](http://repo.polyv.net/android/sdk/2.8.1/api/com/easefun/polyvsdk/video/PolyvVideoView.html)新增一个[setVideoPath](http://repo.polyv.net/android/sdk/2.8.1/api/com/easefun/polyvsdk/video/PolyvVideoView.html#setVideoPath-java.lang.String-java.util.Map-)重载方法。视频地址播放支持设置header。
+
+### 新增功能
+* 视频地址播放新增自动续播功能。
+
+### 功能完善&bug修复
+* 视频播放过程中出现错误，增加自动重试逻辑，提升播放体验。
+* 优化日志上报机制，提升SDK排查错误能力。
+* 减少投屏功能的日志输出量。
+* 修复播放器屏幕不会常亮的问题。之前在demo中设置屏幕常亮的方法可以去掉。
+
+### 修改依赖
+```Groovy
+//compile 'com.easefun.polyv:polyvPlayer:2.8.0'//SDK核心包
+compile 'com.easefun.polyv:polyvPlayer:2.8.1'//SDK核心包
+//compile 'com.easefun.polyv:polyvDownload:2.8.0'//SDK下载功能
+compile 'com.easefun.polyv:polyvDownload:2.8.1'//SDK下载功能
+//compile 'com.easefun.polyv:polyvScreencast:0.2.0'//SDK投屏功能
+compile 'com.easefun.polyv:polyvScreencast:0.2.1'//SDK投屏功能
+```
+
+__jar和so都由maven仓库统一管理，通过依赖自动引入。__<br/>
+
+API文档请看[v2.8.1 API](http://repo.polyv.net/android/sdk/2.8.1/api/index.html)
+
 ### 2019-05-06 polyv-android-sdk-2.0.0-demo v2.8.0
 ### 设置学员唯一标识
 __请调用`PolyvSDKClient`的[setViewerId](

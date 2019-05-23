@@ -17,6 +17,10 @@ http://repo.polyv.net/android/sdk/2.8.1/api/com/easefun/polyvsdk/PolyvSDKClient.
 * 减少投屏功能的日志输出量。
 * 修复播放器屏幕不会常亮的问题。之前在demo中设置屏幕常亮的方法可以去掉。
 
+
+### 必要修改
+* 2.8.0版本开始播放器的渲染控件由SurfaceView更改为TextureView，由于渲染控件间的层级问题，如果是使用demo中的弹幕功能，那么弹幕的view需要更改为DanmakuView才能正常使用。如果是点播sdk和直播sdk同时集成，那么直播sdk的弹幕渲染控件也需要改为DanmakuView。
+
 ### 修改依赖
 ```Groovy
 //compile 'com.easefun.polyv:polyvPlayer:2.8.0'//SDK核心包
@@ -57,7 +61,7 @@ http://repo.polyv.net/android/sdk/2.8.0/api/com/easefun/polyvsdk/PolyvSDKClient.
 * 补充答题统计功能。
 
 ### 必要修改
-* 该版本播放器的渲染控件由SurfaceView更改为TextureView，由于渲染控件间的层级问题，如果是使用demo中的弹幕功能，那么弹幕的view需要更改为DanmakuView才能正常使用。
+* 该版本播放器的渲染控件由SurfaceView更改为TextureView，由于渲染控件间的层级问题，如果是使用demo中的弹幕功能，那么弹幕的view需要更改为DanmakuView才能正常使用。如果是点播sdk和直播sdk同时集成，那么直播sdk的弹幕渲染控件也需要改为DanmakuView。
 * 该版本播放器内部不会主动调用保持屏幕常亮方法，可以在demo中使用view.setKeepScreenOn(true)方法来设置屏幕常亮。
 
 ### 修改依赖

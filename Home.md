@@ -1,5 +1,26 @@
 欢迎
 ===
+### 2019-06-18 polyv-android-sdk-2.0.0-demo v2.8.3
+### 设置学员唯一标识
+__请调用`PolyvSDKClient`的[setViewerId](
+http://repo.polyv.net/android/sdk/2.8.2/api/com/easefun/polyvsdk/PolyvSDKClient.html#setViewerId-java.lang.String-)方法设置学员唯一标识。可以获得Polyv更好的技术支持服务，设置学员唯一标识的[意义点这里](https://github.com/easefun/polyv-android-sdk-2.0-demo/wiki/10.设置学员唯一标识的意义)__。
+
+### 功能完善&bug修复
+* 修复播放器destroy方法和播放控制方法并发可能会出现异常问题。
+
+### 必要修改
+* 从[2.8.0](https://github.com/easefun/polyv-android-sdk-2.0-demo/releases/tag/v2.8.0)版本开始播放器的渲染控件由SurfaceView更改为TextureView，由于渲染控件间的层级问题，如果是使用demo中的弹幕功能，那么弹幕的view需要更改为DanmakuView才能正常使用。如果是点播sdk和直播sdk同时集成，那么直播sdk的弹幕渲染控件也需要改为DanmakuView。
+
+### 修改依赖
+```Groovy
+//compile 'com.easefun.polyv:polyvPlayer:2.8.2'//SDK核心包
+compile 'com.easefun.polyv:polyvPlayer:2.8.3'//SDK核心包
+```
+
+__jar和so都由maven仓库统一管理，通过依赖自动引入。__<br/>
+
+API文档请看[v2.8.3 API](http://repo.polyv.net/android/sdk/2.8.3/api/index.html)
+
 ### 2019-06-10 polyv-android-sdk-2.0.0-demo v2.8.2
 ### 设置学员唯一标识
 __请调用`PolyvSDKClient`的[setViewerId](

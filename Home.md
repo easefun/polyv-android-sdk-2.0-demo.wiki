@@ -1,5 +1,41 @@
 欢迎
 ===
+### 2019-08-8 polyv-android-sdk-2.0.0-demo v2.9.0
+### 设置学员唯一标识
+__请调用`PolyvSDKClient`的[setViewerId](
+http://repo.polyv.net/android/sdk/2.8.2/api/com/easefun/polyvsdk/PolyvSDKClient.html#setViewerId-java.lang.String-)方法设置学员唯一标识。可以获得Polyv更好的技术支持服务，设置学员唯一标识的[意义点这里](https://github.com/easefun/polyv-android-sdk-2.0-demo/wiki/10.设置学员唯一标识的意义)__。
+
+### 新增接口
+* 新增替换问答接口。[PolyvVideoView.changeQuestion(int showTime, ArrayList<PolyvQuestionVO> questionVOList)](http://repo.polyv.net/android/sdk/2.9.0/api/com/easefun/polyvsdk/video/PolyvVideoView.html#changeQuestion-int-java.util.ArrayList-)，见demo中`PolyvPlayerAnswerView`类示例。
+*  新增设置SDK加密串方法。[PolyvVideoView.settingsWithConfigString(config, aeskey, iv)](http://repo.polyv.net/android/sdk/2.9.0/api/com/easefun/polyvsdk/PolyvSDKClient.html#settingsWithConfigString-java.lang.String-java.lang.String-java.lang.String-)，跟iOS对其接口名称。
+
+### 新增功能
+* 新增支持子账号的功能。使用[PolyvSDkClient.settingsWithAppId(appId, secretKey, userId)](http://repo.polyv.net/android/sdk/2.9.0/api/com/easefun/polyvsdk/PolyvSDKClient.html#settingsWithAppId-java.lang.String-java.lang.String-java.lang.String-)方法。
+* 新增支持自定义片头功能。使用[PolyvVideoView.setCustomTeaser(url, int duration) ](http://repo.polyv.net/android/sdk/2.9.0/api/com/easefun/polyvsdk/video/PolyvVideoView.html#setCustomTeaser-java.lang.String-int-)方法。
+
+### 功能完善&bug修复
+* 自定义问答增加showTime功能，见demo中`PolyvCustomQuestionBuilder`类示例。
+* 问答新增[PolyvPlayErrorReason.QUESTION_CLIENT_ERROR](http://repo.polyv.net/android/sdk/2.9.0/api/com/easefun/polyvsdk/video/PolyvPlayErrorReason.html#QUESTION_CLIENT_ERROR)、[PolyvPlayErrorReason.QUESTION_SERVER_ERROR](http://repo.polyv.net/android/sdk/2.9.0/api/com/easefun/polyvsdk/video/PolyvPlayErrorReason.html#QUESTION_SERVER_ERROR)错误类型。需要更新`PolyvErrorMessageUtils`类。
+* 更新httpdns混淆配置。
+* 全屏播放隐藏虚拟键，[diff](https://github.com/easefun/polyv-android-sdk-2.0-demo/commit/68b85d823b06039811bf9d5bdb26c31a68f45eef#diff-e0cb4db0cd21598968c2782fb2609afe)。
+* 发送弹幕接口新增参数：弹幕Id。且对发送弹幕的参数进行了校验。见demo中`PolyvPlayerDanmuFragment`类`PolyvDanmakuManager.SendDanmakuListener`回调方法示例。
+
+### 必要修改
+* 从[2.8.0](https://github.com/easefun/polyv-android-sdk-2.0-demo/releases/tag/v2.8.0)版本开始播放器的渲染控件由SurfaceView更改为TextureView，由于渲染控件间的层级问题，如果是使用demo中的弹幕功能，那么弹幕的view需要更改为DanmakuView才能正常使用。如果是点播sdk和直播sdk同时集成，那么直播sdk的弹幕渲染控件也需要改为DanmakuView。
+* 自定义问答功能这个版本进行了重构，不向前兼容，升级到当前SDK版本，需要升级自定义问答功能。见demo中`PolyvPlayerAnswerView`类示例。
+
+### 修改依赖
+```Groovy
+//compile 'com.easefun.polyv:polyvPlayer:2.8.3'//SDK核心包
+compile 'com.easefun.polyv:polyvPlayer:2.9.0'//SDK核心包
+//compile 'com.easefun.polyv:polyvSub:2.8.0'//弹幕、截图功能中使用
+compile 'com.easefun.polyv:polyvSub:2.9.0'//弹幕、截图功能中使用
+```
+
+__jar和so都由maven仓库统一管理，通过依赖自动引入。__<br/>
+
+API文档请看[v2.9.0 API](http://repo.polyv.net/android/sdk/2.9.0/api/index.html)
+
 ### 2019-06-18 polyv-android-sdk-2.0.0-demo v2.8.3
 ### 设置学员唯一标识
 __请调用`PolyvSDKClient`的[setViewerId](

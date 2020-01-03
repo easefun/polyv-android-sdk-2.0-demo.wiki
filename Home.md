@@ -15,7 +15,9 @@ http://repo.polyv.net/android/sdk/2.11.0/api/com/easefun/polyvsdk/PolyvSDKClient
 ### 功能完善&bug修复
 * 进入后台播放开启foreground service。
 * 修复setViewLogParam2无效的问题。
-* 修复已知bug。
+* 优化下载，避免包冲突导致解压卡住的问题。
+* 完善日志系统，添加flow、seek日志。
+* 修复部分操作会导致carsh的bug。
 
 ### 必要修改
 * 从[2.8.0](https://github.com/easefun/polyv-android-sdk-2.0-demo/releases/tag/v2.8.0)版本开始播放器的渲染控件由SurfaceView更改为TextureView，由于渲染控件间的层级问题，如果是使用demo中的弹幕功能，那么弹幕的view需要更改为DanmakuView才能正常使用。如果是点播sdk和直播sdk同时集成，那么直播sdk的弹幕渲染控件也需要改为DanmakuView。

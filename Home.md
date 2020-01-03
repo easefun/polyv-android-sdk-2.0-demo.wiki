@@ -7,7 +7,7 @@ http://repo.polyv.net/android/sdk/2.11.0/api/com/easefun/polyvsdk/PolyvSDKClient
 
 ### 新增接口
 * 修复下载偶现队列错误的问题。新增接口[PolyvDownloader.setPolyvDownloadBeforeStartListener2](http://repo.polyv.net/android/sdk/2.11.0/api/com/easefun/polyvsdk/download/PolyvDownloaderListenerEvent.html#setPolyvDownloadBeforeStartListener2-com.easefun.polyvsdk.download.listener.IPolyvDownloaderBeforeStartListener2-)、[PolyvDownloader.setPolyvDownloadWaitingListener](http://repo.polyv.net/android/sdk/2.11.0/api/com/easefun/polyvsdk/download/PolyvDownloaderListenerEvent.html#setPolyvDownloadWaitingListener-com.easefun.polyvsdk.download.listener.IPolyvDownloaderWaitingListener-)。
-* 新增获取观看视频内容时长的接口。
+* 新增获取观看视频内容时长的接口[PolyvVideoView.getVideoContentPlayedTime](http://repo.polyv.net/android/sdk/2.11.0/api/com/easefun/polyvsdk/video/PolyvVideoView.html#getVideoContentPlayedTime--)。
 
 ### 新增功能
 * 新增Android8.0画中画功能。

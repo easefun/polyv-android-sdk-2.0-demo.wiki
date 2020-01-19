@@ -14,7 +14,7 @@ http://repo.polyv.net/android/sdk/2.11.1/api/com/easefun/polyvsdk/PolyvSDKClient
 
 ### 修改依赖
 ```Groovy
-//compile 'com.easefun.polyv:polyvPlayer:2.10.0'//SDK核心包
+//compile 'com.easefun.polyv:polyvPlayer:2.11.0'//SDK核心包
 implementation 'com.easefun.polyv:polyvPlayer:2.11.1'//SDK核心包
 ```
 

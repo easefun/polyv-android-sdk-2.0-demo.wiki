@@ -13,7 +13,6 @@ http://repo.polyv.net/android/sdk/2.11.1/api/com/easefun/polyvsdk/PolyvSDKClient
 * 从[2.8.0](https://github.com/easefun/polyv-android-sdk-2.0-demo/releases/tag/v2.8.0)版本开始播放器的渲染控件由SurfaceView更改为TextureView，由于渲染控件间的层级问题，如果是使用demo中的弹幕功能，那么弹幕的view需要更改为DanmakuView才能正常使用。如果是点播sdk和直播sdk同时集成，那么直播sdk的弹幕渲染控件也需要改为DanmakuView。
 
 ### 修改依赖
-__polyvPlayer包和polyvDownload包需要同时升级。__
 ```Groovy
 //compile 'com.easefun.polyv:polyvPlayer:2.10.0'//SDK核心包
 implementation 'com.easefun.polyv:polyvPlayer:2.11.1'//SDK核心包

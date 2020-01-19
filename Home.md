@@ -6,7 +6,7 @@ __请调用`PolyvSDKClient`的[setViewerId](
 http://repo.polyv.net/android/sdk/2.11.1/api/com/easefun/polyvsdk/PolyvSDKClient.html#setViewerId-java.lang.String-)方法设置学员唯一标识。可以获得Polyv更好的技术支持服务，设置学员唯一标识的[意义点这里](https://github.com/easefun/polyv-android-sdk-2.0-demo/wiki/10.设置学员唯一标识的意义)__。
 
 ### bug修复
-* 修复打点信息携带"-"引起的崩溃问题。
+* 修复打点信息携带"-"字符引起的崩溃问题。
 
 ### 必要修改
 * 旧版本的下载存在队列错误的问题，无法向前兼容，请使用最新版本的下载队列，参考[diff](https://github.com/easefun/polyv-android-sdk-2.0-demo/commit/742eab45026fbe9c9e19c9d61ef2203949a5acce#diff-3ef6bab6a4d852e377d11f8d75b79fda)。

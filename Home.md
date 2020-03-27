@@ -1,5 +1,38 @@
 欢迎
 ===
+### 2020-03-27 polyv-android-sdk-2.0.0-demo v2.12.0
+### 设置学员唯一标识
+__请调用`PolyvSDKClient`的[setViewerId](
+http://repo.polyv.net/android/sdk/2.12.0/api/com/easefun/polyvsdk/PolyvSDKClient.html#setViewerId-java.lang.String-)方法设置学员唯一标识。可以获得Polyv更好的技术支持服务，设置学员唯一标识的[意义点这里](https://github.com/easefun/polyv-android-sdk-2.0-demo/wiki/10.设置学员唯一标识的意义)__。
+
+### 新增功能
+* 添加长按屏幕快进的功能。
+
+### 功能完善&bug修复
+* 优化httpdns的请求逻辑。
+* 修复token过期，视频播放失败的问题。
+* 修复子账号无法正常下载ppt的问题。
+* 修复问答图片没有正常显示的问题。
+* 添加设置全屏播放时视频方向的方法。
+* 修改关闭弹幕时会隐藏发送弹幕按钮。
+
+### 必要修改
+* 旧版本的下载存在队列错误的问题，无法向前兼容，请使用最新版本的下载队列，参考[diff](https://github.com/easefun/polyv-android-sdk-2.0-demo/commit/742eab45026fbe9c9e19c9d61ef2203949a5acce#diff-3ef6bab6a4d852e377d11f8d75b79fda)。
+* 从[2.8.0](https://github.com/easefun/polyv-android-sdk-2.0-demo/releases/tag/v2.8.0)版本开始播放器的渲染控件由SurfaceView更改为TextureView，由于渲染控件间的层级问题，如果是使用demo中的弹幕功能，那么弹幕的view需要更改为DanmakuView才能正常使用。如果是点播sdk和直播sdk同时集成，那么直播sdk的弹幕渲染控件也需要改为DanmakuView。
+
+### 修改依赖
+__polyvPlayer包和polyvDownload包需要同时升级。__
+```Groovy
+//compile 'com.easefun.polyv:polyvPlayer:2.11.1'//SDK核心包
+implementation 'com.easefun.polyv:polyvPlayer:2.12.0'//SDK核心包
+//compile 'com.easefun.polyv:polyvDownload:2.11.0'//SDK下载功能
+implementation 'com.easefun.polyv:polyvDownload:2.12.0'//SDK下载功能
+```
+
+__jar和so都由maven仓库统一管理，通过依赖自动引入。__<br/>
+
+API文档请看[v2.12.0 API](http://repo.polyv.net/android/sdk/2.12.0/api/index.html)
+
 ### 2020-01-19 polyv-android-sdk-2.0.0-demo v2.11.1
 ### 设置学员唯一标识
 __请调用`PolyvSDKClient`的[setViewerId](

@@ -6,7 +6,7 @@ __请调用`PolyvSDKClient`的[setViewerId](
 http://repo.polyv.net/android/sdk/2.12.1/api/com/easefun/polyvsdk/PolyvSDKClient.html#setViewerId-java.lang.String-)方法设置学员唯一标识。可以获得Polyv更好的技术支持服务，设置学员唯一标识的[意义点这里](https://github.com/easefun/polyv-android-sdk-2.0-demo/wiki/10.设置学员唯一标识的意义)__。
 
 ### 新增功能
-* 新增设置预加载时长参数。[PolyvVideoView.setMaxCacheSize](http://repo.polyv.net/android/sdk/2.12.1/api/com/easefun/polyvsdk/video/PolyvVideoView.html#setMaxCacheSize-long-)
+* 新增设置预加载时长参数。[PolyvVideoView.setMaxCacheSize](http://repo.polyv.net/android/sdk/2.12.1/api/com/easefun/polyvsdk/video/PolyvVideoView.html#setMaxCacheSize-long-)，[PolyvVideoView.setMaxCacheDuration](http://repo.polyv.net/android/sdk/2.12.1/api/com/easefun/polyvsdk/video/PolyvVideoView.html#setMaxCacheDuration-int-)
 * 新增设置播放器logo配置。参考demo中的`PolyvPlayerLogoView`的使用。
 * 新增禁止进度条拖动配置。参考demo中的`PolyvPlayerMediaController`的`dragSeekStrategy`成员字段。
 
@@ -24,7 +24,7 @@ __polyvPlayer包和polyvDownload包需要同时升级到最新版本。__
 //compile 'com.easefun.polyv:polyvPlayer:2.12.0'//SDK核心包
 implementation 'com.easefun.polyv:polyvPlayer:2.12.1'//SDK核心包
 //compile 'com.easefun.polyv:polyvPlayerABI:1.8.0'//SDK核心包
-implementation 'com.easefun.polyv:polyvDownload:1.9.2'//SDK核心包
+implementation 'com.easefun.polyv:polyvPlayerABI:1.9.2'//SDK核心包
 ```
 
 __jar和so都由maven仓库统一管理，通过依赖自动引入。__<br/>

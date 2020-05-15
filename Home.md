@@ -11,7 +11,7 @@ http://repo.polyv.net/android/sdk/2.12.1/api/com/easefun/polyvsdk/PolyvSDKClient
 * 新增禁止进度条拖动配置。参考demo中的`PolyvPlayerMediaController`的`dragSeekStrategy`成员字段。
 
 ### 功能完善&bug修复
-* 完善播放失败的重试机制。
+* 完善播放器播放失败的重试机制。
 * 修复播放器销毁后监听器还回调的问题。
 
 ### 必要修改

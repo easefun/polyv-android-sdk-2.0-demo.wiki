@@ -1,5 +1,34 @@
 欢迎
 ===
+### 2020-06-02 polyv-android-sdk-2.0.0-demo v2.12.2
+### 设置学员唯一标识
+__请调用`PolyvSDKClient`的[setViewerId](
+http://repo.polyv.net/android/sdk/2.12.1/api/com/easefun/polyvsdk/PolyvSDKClient.html#setViewerId-java.lang.String-)方法设置学员唯一标识。可以获得Polyv更好的技术支持服务，设置学员唯一标识的[意义点这里](https://github.com/easefun/polyv-android-sdk-2.0-demo/wiki/10.设置学员唯一标识的意义)__。
+
+### 新增功能
+* 新增接口PolyvVideoView.getRealPlayStatus()获取视频实时状态
+
+### 功能完善&bug修复
+* 优化统计日志逻辑
+* 修复播放器与云课堂0.12.0及以下版本的冲突问题
+
+### 必要修改
+* 旧版本的下载存在队列错误的问题，无法向前兼容，请使用最新版本的下载队列，参考[diff](https://github.com/easefun/polyv-android-sdk-2.0-demo/commit/742eab45026fbe9c9e19c9d61ef2203949a5acce#diff-3ef6bab6a4d852e377d11f8d75b79fda)。
+* 从[2.8.0](https://github.com/easefun/polyv-android-sdk-2.0-demo/releases/tag/v2.8.0)版本开始播放器的渲染控件由SurfaceView更改为TextureView，由于渲染控件间的层级问题，如果是使用demo中的弹幕功能，那么弹幕的view需要更改为DanmakuView才能正常使用。如果是点播sdk和直播sdk同时集成，那么直播sdk的弹幕渲染控件也需要改为DanmakuView。
+
+### 修改依赖
+__polyvPlayer包和polyvDownload包需要同时升级到最新版本。__
+```Groovy
+//compile 'com.easefun.polyv:polyvPlayer:2.12.1'//SDK核心包
+implementation 'com.easefun.polyv:polyvPlayer:2.12.2'//SDK核心包
+//compile 'com.easefun.polyv:polyvPlayerABI:1.9.2'//SDK核心包
+implementation 'com.easefun.polyv:polyvPlayerABI:1.9.3'//SDK核心包
+```
+
+__jar和so都由maven仓库统一管理，通过依赖自动引入。__<br/>
+
+API文档请看[v2.12.2 API](http://repo.polyv.net/android/sdk/2.12.2/api/index.html)
+
 ### 2020-05-15 polyv-android-sdk-2.0.0-demo v2.12.1
 ### 设置学员唯一标识
 __请调用`PolyvSDKClient`的[setViewerId](

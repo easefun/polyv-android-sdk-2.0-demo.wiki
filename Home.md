@@ -6,11 +6,11 @@ __请调用`PolyvSDKClient`的[setViewerId](
 http://repo.polyv.net/android/sdk/2.12.1/api/com/easefun/polyvsdk/PolyvSDKClient.html#setViewerId-java.lang.String-)方法设置学员唯一标识。可以获得Polyv更好的技术支持服务，设置学员唯一标识的[意义点这里](https://github.com/easefun/polyv-android-sdk-2.0-demo/wiki/10.设置学员唯一标识的意义)__。
 
 ### 功能完善&bug修复
-* SDK适配到Android Q，注意自此版本开始，下载目录仅限私有目录。
-* 优化加解密算法
-* 优化音频焦点处理
-* 修复下载导致的崩溃异常，修复异常30027错误。
-* 修复wav格式的音频源文件切换倍速无效
+* SDK适配到Android Q，注意自此版本开始，下载目录仅限私有目录。[SDK、Demo]
+* 安全性升级。[SDK]
+* 优化音频焦点处理。[SDK]
+* 修复下载导致的崩溃异常，修复异常30027错误。[SDK]
+* 修复wav格式的音频源文件切换倍速无效[SDK]
 
 ### 必要修改
 * 旧版本的下载存在队列错误的问题，无法向前兼容，请使用最新版本的下载队列，参考[diff](https://github.com/easefun/polyv-android-sdk-2.0-demo/commit/742eab45026fbe9c9e19c9d61ef2203949a5acce#diff-3ef6bab6a4d852e377d11f8d75b79fda)。

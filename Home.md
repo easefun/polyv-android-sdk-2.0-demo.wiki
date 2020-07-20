@@ -1,5 +1,35 @@
 欢迎
 ===
+### 2020-07-20 polyv-android-sdk-2.0.0-demo v2.13.0
+### 设置学员唯一标识
+__请调用`PolyvSDKClient`的[setViewerId](
+http://repo.polyv.net/android/sdk/2.12.1/api/com/easefun/polyvsdk/PolyvSDKClient.html#setViewerId-java.lang.String-)方法设置学员唯一标识。可以获得Polyv更好的技术支持服务，设置学员唯一标识的[意义点这里](https://github.com/easefun/polyv-android-sdk-2.0-demo/wiki/10.设置学员唯一标识的意义)__。
+
+### 功能完善&bug修复
+* SDK适配到Android Q，注意自此版本开始，下载目录仅限私有目录。
+* 优化加解密算法
+* 优化音频焦点处理
+* 修复下载导致的崩溃异常，修复异常30027错误。
+* 修复wav格式的音频源文件切换倍速无效
+
+### 必要修改
+* 旧版本的下载存在队列错误的问题，无法向前兼容，请使用最新版本的下载队列，参考[diff](https://github.com/easefun/polyv-android-sdk-2.0-demo/commit/742eab45026fbe9c9e19c9d61ef2203949a5acce#diff-3ef6bab6a4d852e377d11f8d75b79fda)。
+* 从[2.8.0](https://github.com/easefun/polyv-android-sdk-2.0-demo/releases/tag/v2.8.0)版本开始播放器的渲染控件由SurfaceView更改为TextureView，由于渲染控件间的层级问题，如果是使用demo中的弹幕功能，那么弹幕的view需要更改为DanmakuView才能正常使用。如果是点播sdk和直播sdk同时集成，那么直播sdk的弹幕渲染控件也需要改为DanmakuView。
+* 从[2.13.0](https://github.com/easefun/polyv-android-sdk-2.0-demo/releases/tag/v2.13.0)开始，设置下载目录在Android Q版本后仅支持私有目录，强烈建议开发者提前做好数据迁移工作。若保存在非私有目录，则在Android Q后存储相关功能将受限，Android Q以下不受影响。同时也可以设置`requestLegacyExternalStorage`开启Android Q的兼容模式来临时过渡。
+
+### 修改依赖
+更新以下各依赖版本
+```Groovy
+implementation 'com.easefun.polyv:polyvPlayer:2.13.0'//SDK核心包
+implementation 'com.easefun.polyv:polyvPlayerABI:1.9.5//SDK核心包
+implementation 'com.easefun.polyv:polyvDownload:2.13.0'//SDK下载功能'
+implementation 'com.easefun.polyv:polyvUpload:2.3.0'//SDK上传功能
+```
+
+__jar和so都由maven仓库统一管理，通过依赖自动引入。__<br/>
+
+API文档请看[v2.13.0 API](http://repo.polyv.net/android/sdk/2.13.0/api/index.html)
+
 ### 2020-06-02 polyv-android-sdk-2.0.0-demo v2.12.2
 ### 设置学员唯一标识
 __请调用`PolyvSDKClient`的[setViewerId](

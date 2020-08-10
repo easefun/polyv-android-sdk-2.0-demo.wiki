@@ -21,7 +21,7 @@ http://repo.polyv.net/android/sdk/2.12.1/api/com/easefun/polyvsdk/PolyvSDKClient
 更新以下各依赖版本
 ```Groovy
 implementation 'com.easefun.polyv:polyvPlayer:2.13.0'//SDK核心包
-implementation 'com.easefun.polyv:polyvPlayerABI:1.9.5//SDK核心包
+implementation 'com.easefun.polyv:polyvPlayerABI:1.9.6//SDK核心包
 implementation 'com.easefun.polyv:polyvDownload:2.13.0'//SDK下载功能'
 implementation 'com.easefun.polyv:polyvUpload:2.3.0'//SDK上传功能
 ```

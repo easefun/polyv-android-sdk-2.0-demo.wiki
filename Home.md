@@ -1,5 +1,60 @@
 欢迎
 ===
+由于[ bintray 停服 ](https://jfrog.com/blog/into-the-sunset-bintray-jcenter-gocenter-and-chartcenter/) 导致历史版本依赖将不可使用。旧版本用户请升级至v2.15.2+。如集成Demo层建议同步更新。
+
+### 功能完善&bug修复
+* 【SDK】适配DRM12方案下的视频播放与下载
+* 【SDK】播放器私有化
+* 【SDK】播放器适配android 11机型的tag pointer问题
+
+### 修改依赖
+``` groovy
+//打开项目级别根目录的 build.gradle，补充MavenCentral源地址
+allprojects {
+    repositories {
+        //...省略
+        //mavenCentral 源
+        mavenCentral()
+        //阿里云效关于central的镜像
+        maven{
+            url 'https://maven.aliyun.com/repository/central'
+        }
+        //阿里云效仓库，必须添加
+        maven {
+            credentials {
+                username '609cc5623a10edbf36da9615'
+                password 'EbkbzTNHRJ=P'
+            }
+            url 'https://packages.aliyun.com/maven/repository/2102846-release-8EVsoM/'
+        }
+    }
+}
+
+//修改对应的sdk依赖，注意groupId已经变更，请整个依赖复制修改，请勿仅改动版本号
+    implementation 'net.polyv.android:polyvPlayer:2.16.0'//SDK核心包
+    implementation 'net.polyv.android:polyvDownload:2.16.0'//SDK下载功能
+    implementation 'net.polyv.android:polyvUpload:2.3.3'//SDK上传功能
+    implementation 'net.polyv.android:polyvGif:2.2.2'//demo中课程讨论区显示的内容里用到的包
+    implementation 'net.polyv.android:polyvSub:2.15.2'//弹幕、截图功能中使用
+ 
+    implementation files("libs/source-lecast-release.aar")//乐播投屏sdk，2.15.0起改为demo层集成，详细说明见wiki文档
+
+```
+
+
+API文档请看[v2.16.0 API](http://repo.polyv.net/android/sdk/2.16.0/api/index.html)
+
+### 设置学员唯一标识
+__请调用`PolyvSDKClient`的[setViewerId](
+http://repo.polyv.net/android/sdk/2.12.1/api/com/easefun/polyvsdk/PolyvSDKClient.html#setViewerId-java.lang.String-)方法设置学员唯一标识。可以获得Polyv更好的技术支持服务，设置学员唯一标识的[意义点这里](https://github.com/easefun/polyv-android-sdk-2.0-demo/wiki/10.设置学员唯一标识的意义)__。
+
+### 必要修改
+* 旧版本的下载存在队列错误的问题，无法向前兼容，请使用最新版本的下载队列，参考[diff](https://github.com/easefun/polyv-android-sdk-2.0-demo/commit/742eab45026fbe9c9e19c9d61ef2203949a5acce#diff-3ef6bab6a4d852e377d11f8d75b79fda)。
+* 从[2.8.0](https://github.com/easefun/polyv-android-sdk-2.0-demo/releases/tag/v2.8.0)版本开始播放器的渲染控件由SurfaceView更改为TextureView，由于渲染控件间的层级问题，如果是使用demo中的弹幕功能，那么弹幕的view需要更改为DanmakuView才能正常使用。如果是点播sdk和直播sdk同时集成，那么直播sdk的弹幕渲染控件也需要改为DanmakuView。
+* 从[2.13.0](https://github.com/easefun/polyv-android-sdk-2.0-demo/releases/tag/v2.13.0)开始，设置下载目录在Android Q版本后仅支持私有目录，强烈建议开发者提前做好数据迁移工作。若保存在非私有目录，则在Android Q后存储相关功能将受限，Android Q以下不受影响。同时也可以设置`requestLegacyExternalStorage`开启Android Q的兼容模式来临时过渡。
+* 从[2.15.0](https://github.com/easefun/polyv-android-sdk-2.0-demo/releases/tag/v2.15.0)开始，投屏SDK正式转移到Demo层，旧版的点播投屏仍旧可以使用，但投屏sdk不再维护更新。旧版投屏SDK和`com.easefun.polyv:polyvPlayer:2.15.0+`存在冲突。详情查看Wiki[《7.视频投屏》](https://github.com/easefun/polyv-android-sdk-2.0-demo/wiki/7.%E8%A7%86%E9%A2%91%E6%8A%95%E5%B1%8F)介绍
+* 从[2.15.2](https://github.com/easefun/polyv-android-sdk-2.0-demo/tree/v2.15.2)开始，旧版SDK由于Bintray停服将废弃使用，请使用新版本v2.15.2+集成。投屏SDK自2.15.0起移动到了Demo层，故不迁移更新，请开发者集成新版。
+
 ### 2020-12-23 polyv-android-sdk-2.0.0-demo v2.14.0
 ### 设置学员唯一标识
 __请调用`PolyvSDKClient`的[setViewerId](

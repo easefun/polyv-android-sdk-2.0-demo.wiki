@@ -31,7 +31,7 @@ allprojects {
 }
 
 //修改对应的sdk依赖，注意groupId已经变更，请整个依赖复制修改，请勿仅改动版本号
-    implementation 'net.polyv.android:polyvPlayer:2.16.0'//SDK核心包
+    implementation 'net.polyv.android:polyvPlayer:2.16.1'//SDK核心包
     implementation 'net.polyv.android:polyvDownload:2.16.0'//SDK下载功能
     implementation 'net.polyv.android:polyvUpload:2.3.3'//SDK上传功能
     implementation 'net.polyv.android:polyvGif:2.2.2'//demo中课程讨论区显示的内容里用到的包
